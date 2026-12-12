@@ -1,0 +1,15 @@
+{
+    "Auth": true,
+    "User": true,
+    "Invitation": true,
+    "Education": true,
+    "Mosque": true,
+    "Dashboard": true,
+    "Community": true,
+    "Common": true,
+    "Complaint": true,
+    "Donation": true,
+    "MaintenanceRequest": true,
+    "Volunteer": true,
+    "Geo": true
+}
